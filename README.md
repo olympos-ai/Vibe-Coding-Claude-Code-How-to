@@ -1,526 +1,110 @@
-# 🚀 Vibe Coding with Claude Code: PLANNING.md + Task.md Methodology
+# Building Software with Claude Code: The Two-File Method
 
-> A systematic approach to building software projects with AI assistance - stay organized, ship faster, and never lose context.
+A simple way to stay organized when building software with AI. Use two files to keep your planning and implementation straight.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-orange)](https://claude.ai/code)
+## What This Is
 
----
+When you're building software with Claude Code, it's easy to lose track of what you're doing. This method uses two files to keep everything organized:
 
-## 📖 Table of Contents
+**PLANNING.md** - What you're building and why
+**Task.md** - How you're building it, step by step
 
-- [What is This?](#what-is-this)
-- [Why Use This Methodology?](#why-use-this-methodology)
-- [Quick Start](#quick-start)
-- [The Two-File System](#the-two-file-system)
-- [How to Use](#how-to-use)
-- [Templates](#templates)
-- [Real-World Example](#real-world-example)
-- [Best Practices](#best-practices)
-- [Contributing](#contributing)
-- [License](#license)
+## Why This Works
 
----
+Working with AI on a project can get messy fast. You lose context between sessions, forget what you already built, and end up explaining the same things over and over.
 
-## 🤔 What is This?
+The solution is simple: keep your big-picture strategy separate from your daily tasks. PLANNING.md holds your vision and decisions. Task.md breaks everything down into checkboxes you can actually work through.
 
-This repository contains a **proven methodology** for building software projects using [Claude Code](https://claude.ai/code) with two complementary planning documents:
+Claude Code reads both files and understands exactly where you are in your project.
 
-1. **PLANNING.md** - Your strategic vision and high-level decisions
-2. **Task.md** - Your tactical implementation roadmap with progress tracking
+## How to Use It
 
-This system helps you:
-- ✅ Stay organized throughout development
-- ✅ Give Claude Code better context for more relevant suggestions
-- ✅ Track progress visually with checkboxes
-- ✅ Document decisions for your future self and team
-- ✅ Ship projects systematically without getting lost
+### Starting Out
 
----
+1. Copy the templates to your project
+2. Fill out PLANNING.md with your project idea, who it's for, and what features you need
+3. Ask Claude to turn your PLANNING.md into a Task.md with checkboxes
+4. Start working through the tasks
 
-## 💡 Why Use This Methodology?
+### Daily Work
 
-### The Problem
+Just tell Claude: `@Task.md what should I work on next?`
 
-Building software with AI assistance can get chaotic:
-- 😵 Lost context between sessions
-- 🔄 Repeating the same explanations to AI
-- 📝 Forgetting what you've already built
-- 🎯 Unclear priorities and next steps
-- 🤷 Mixing strategic decisions with implementation details
+It'll look at what's done, what's left, and suggest what to tackle. When you finish something, check it off. Claude keeps track and helps you stay on course.
 
-### The Solution
+### Example Commands
 
-**Separate strategy from tactics** using two focused documents:
-
+**Getting started:**
 ```
-PLANNING.md (The "What" and "Why")
-   ↓
-   Defines vision, features, and architecture
-   ↓
-Task.md (The "How" and "When")
-   ↓
-   Breaks down into actionable implementation steps
-   ↓
-Claude Code uses both for context
-   ↓
-Ship features systematically ✨
+"Help me create a PLANNING.md for a YouTube transcript analyzer"
+"Based on my PLANNING.md, create a Task.md"
 ```
 
-### Benefits
-
-**For Solo Developers:**
-- 📊 Visual progress tracking
-- 🧠 Offload mental overhead
-- 🤖 More effective AI collaboration
-- 📚 Documentation built-in
-
-**For Teams:**
-- 🎯 Aligned on vision and goals
-- 👥 Clear task ownership
-- 🚀 Faster onboarding
-- 📈 Easy progress reviews
-
-**For AI Collaboration:**
-- 🎯 Claude Code understands your project context
-- 💡 More relevant and focused suggestions
-- ✅ Tracks completed vs. pending tasks
-- 🔄 Maintains consistency across sessions
-
----
-
-## ⚡ Quick Start
-
-### 1. Copy the Templates
-
-Download or copy these three files to your project:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/Vibe-Coding-Claude-Code-How-to.git
-cd Vibe-Coding-Claude-Code-How-to
-
-# Copy templates to your project
-cp PLANNING_TEMPLATE.md /path/to/your/project/PLANNING.md
-cp TASK_TEMPLATE.md /path/to/your/project/Task.md
+**While building:**
+```
+"@Task.md What's next?"
+"Mark authentication as done in @Task.md"
+"@Task.md Show me what's left for the MVP"
 ```
 
-### 2. Start with PLANNING.md
-
-Open Claude Code and say:
-
-```
-"I want to build [your project idea]. Help me create a PLANNING.md
-based on PLANNING_TEMPLATE.md"
-```
+## What Goes Where
 
-Claude will guide you through:
-- Defining your project vision
-- Identifying core features
-- Choosing your tech stack
-- Planning your architecture
+**PLANNING.md**
+- Project description
+- Who you're building for
+- Main features
+- Tech stack choices
+- Why you made certain decisions
 
-### 3. Break Down into Task.md
+**Task.md**
+- Step-by-step implementation checklist
+- Database schemas
+- API endpoints
+- Specific technical details
+- Testing and deployment steps
 
-Once your PLANNING.md is solid:
+## Real Example
 
-```
-"Based on PLANNING.md, help me create a detailed Task.md
-for implementation using TASK_TEMPLATE.md"
-```
+Here's how I used this to build Turbotube:
 
-Claude will convert your strategic plan into actionable tasks.
+**PLANNING.md had:**
+- Vision: AI assistant for YouTube creators
+- Target: Content creators first, viewers later
+- Core features: Chat with videos, sentiment analysis, collections
+- Tech: Next.js, Flask, PostgreSQL, Mistral AI
 
-### 4. Start Building
+**Task.md had:**
+- Set up Google OAuth (done)
+- Create database tables (done)
+- Build API endpoints (in progress)
+- Add protected routes (todo)
+- 170+ tasks total
 
-```
-"@Task.md What should I work on next?"
-```
+Result: Shipped MVP in 4 weeks without losing track of anything.
 
-Claude references both files and helps you implement systematically.
+## Tips
 
----
+**Do:**
+- Reference files with @ when talking to Claude (`@Task.md`, `@PLANNING.md`)
+- Check off tasks as soon as you finish them
+- Break big tasks into smaller checkboxes
+- Keep PLANNING.md high-level, Task.md detailed
 
-## 📋 The Two-File System
+**Don't:**
+- Put API specs in PLANNING.md (that's Task.md stuff)
+- Let tasks pile up without checking them off
+- Be vague ("implement auth" vs "Set up Google OAuth with session management")
 
-### PLANNING.md - Strategic Vision
+## Templates Included
 
-**Purpose:** High-level project planning
+**PLANNING_TEMPLATE.md** - Strategic planning template
+**TASK_TEMPLATE.md** - Implementation checklist template
+**HOW_TO_USE_PLANNING_FILES.md** - Detailed guide with examples
 
-**Contains:**
-- 🎯 Project description and goals
-- 👥 Target audience and use cases
-- ⭐ Core features and roadmap
-- 🏗️ Technical architecture decisions
-- 💰 Business model and revenue strategy
-- 📊 Competitive analysis
-- 🎨 Marketing and growth strategy
+## Contributing
 
-**Update when:**
-- Starting a new project
-- Making major architectural decisions
-- Adding significant features
-- Pivoting strategy
+Got ideas to make this better? Open an issue or submit a PR. Real-world examples from your projects are especially welcome.
 
-**Example from our Turbotube project:**
-```markdown
-## Project Description
-Turbotube is the first AI assistant built specifically for YouTube
-– not for PDFs or websites. Analyzes videos and comments in seconds.
+## License
 
-## Target Audiences
-- Creators: Growth & Community Management
-- Viewers: Learning & Research
-
-## Revenue Model
-Credit-based system with daily free limit
-```
-
-### Task.md - Implementation Roadmap
-
-**Purpose:** Detailed execution tracking
-
-**Contains:**
-- ✅ Implementation steps with checkboxes
-- 🔧 Technical specifications
-- 🗄️ Database schemas
-- 🌐 API endpoint definitions
-- 🎨 Component specifications
-- 🧪 Testing requirements
-- 🚀 Deployment tasks
-
-**Update when:**
-- Daily as you complete tasks
-- Breaking down features into subtasks
-- After completing milestones
-- Encountering blockers
-
-**Example from our Turbotube project:**
-```markdown
-### 1. Set Up User Authentication
-- [X] Implement login/registration with Google OAuth
-- [X] Store user IDs in transcript records
-- [ ] Create protected routes
-- [ ] Add Apple OAuth
-
-### 2. Extend Data Model
-- [X] Add `user_id` column to transcripts table
-- [X] Create transcripts table with fields...
-- [ ] Set up Row Level Security (RLS)
-```
-
----
-
-## 🎯 How to Use
-
-### Week 1: Planning Phase
-
-**Day 1-2: Create PLANNING.md**
-```
-You: "Help me create a PLANNING.md for a YouTube transcript analyzer"
-
-Claude: "Let me help you plan this. First, let's clarify:
-- Who is your target audience?
-- What's the main problem you're solving?
-- Do you have a revenue model in mind?"
-
-You: "I want to focus on creators first, viewers later"
-
-Claude: [Creates strategic document with tailored features]
-```
-
-**Day 3: Create Task.md**
-```
-You: "Based on PLANNING.md, create a detailed Task.md starting
-with MVP features"
-
-Claude: [Creates implementation roadmap with Phase 1 tasks]
-```
-
-### Week 2-4: Development Phase
-
-**Daily Workflow:**
-
-```
-Morning:
-You: "@Task.md What should I work on next?"
-Claude: "Looking at your progress, let's implement authentication
-(Section 1). I'll start with Google OAuth..."
-
-Afternoon:
-You: "Authentication is done. Update @Task.md and tell me what's next"
-Claude: [Marks tasks complete, suggests next priority]
-
-End of Day:
-You: "@Task.md Give me a progress report"
-Claude: "Completed: 15/45 tasks (33%). Next up: Database schema..."
-```
-
-### Week 5+: Review and Iterate
-
-```
-You: "Let's review what we've built against PLANNING.md"
-
-Claude: [Compares Task.md progress with PLANNING.md goals]
-
-Completed:
-✅ Google OAuth authentication
-✅ Database with user and transcript tables
-✅ Core API endpoints
-
-Remaining for MVP:
-❌ Permission checks and RLS
-❌ User profile page
-```
-
----
-
-## 📦 Templates
-
-This repository includes three template files:
-
-### 1. PLANNING_TEMPLATE.md
-Strategic planning template with sections for:
-- Project description and vision
-- Target audience analysis
-- Feature roadmap (MVP → Advanced)
-- Technical architecture
-- Revenue model and pricing
-- User journey mapping
-- Competitive analysis
-- Marketing strategy
-- Development roadmap
-
-### 2. TASK_TEMPLATE.md
-Implementation tracking template with:
-- Detailed task breakdowns
-- Progress checkboxes
-- Technical specifications
-- API endpoint definitions
-- Database schema examples
-- Testing strategies
-- Deployment checklists
-- Performance optimization tasks
-
-### 3. HOW_TO_USE_PLANNING_FILES.md
-Comprehensive guide covering:
-- The two-file system explained
-- Step-by-step workflow
-- Real-world examples
-- Advanced tips and tricks
-- Common mistakes to avoid
-- Best practices
-
----
-
-## 🌟 Real-World Example
-
-Here's how I used this system to build [Turbotube](https://turbotube.app):
-
-### PLANNING.md (Strategic Level)
-```markdown
-# Turbotube - AI Assistant for YouTube
-
-## Vision
-First AI assistant built specifically for YouTube creators and viewers
-
-## Target Audiences
-1. Content Creators - Growth & Community Management
-2. Viewers - Learning & Research
-
-## Core Features
-- Chat with video transcripts
-- Comment sentiment analysis
-- Collection management
-- Cross-video knowledge base
-
-## Tech Stack
-- Frontend: Next.js 15 + TypeScript + Tailwind
-- Backend: Flask (Python 3.13)
-- Database: PostgreSQL
-- AI: Mistral AI API
-- Auth: Auth.js with Google OAuth
-```
-
-### Task.md (Tactical Level)
-```markdown
-### 1. Set Up User Authentication
-- [X] Implement Google OAuth login
-- [X] Store user IDs in database
-- [ ] Add Apple OAuth
-- [ ] Create protected routes
-
-### 2. Extend Data Model
-- [X] Create users table
-- [X] Create transcripts table with:
-  - id, user_id, video_id
-  - transcript_with_timestamps
-  - transcript_plain
-  - created_at, youtube_title
-- [ ] Set up Row Level Security
-
-### 3. API Endpoints
-- [X] POST /save_transcript
-- [X] GET /transcripts
-- [X] GET /transcripts/:id
-- [ ] DELETE /transcripts/:id
-- [ ] PUT /transcripts/:id
-```
-
-### Result
-- ✅ **170+ tasks tracked** systematically
-- ✅ **Zero context loss** between coding sessions
-- ✅ **Clear progress visibility** at all times
-- ✅ **Better AI suggestions** from Claude Code
-- ✅ **Shipped MVP** in 4 weeks
-
----
-
-## 💎 Best Practices
-
-### ✅ Do This
-
-1. **Reference files with @**
-   ```
-   "@Task.md What's our progress on authentication?"
-   "@PLANNING.md What tech stack did we decide on?"
-   ```
-
-2. **Update immediately**
-   - Mark tasks complete as soon as they're done
-   - Document decisions when you make them
-
-3. **Break down large tasks**
-   ```markdown
-   - [ ] Implement authentication
-     - [X] Set up OAuth provider
-     - [X] Create login endpoint
-     - [ ] Add protected routes
-     - [ ] Implement logout
-   ```
-
-4. **Keep PLANNING.md high-level**
-   - Focus on "what" and "why"
-   - Save "how" for Task.md
-
-5. **Make Task.md actionable**
-   - Use clear, specific task descriptions
-   - Include technical details and specs
-
-### ❌ Avoid This
-
-1. **Don't mix strategy and tactics**
-   - ❌ Putting API specs in PLANNING.md
-   - ✅ Keep PLANNING.md strategic, Task.md tactical
-
-2. **Don't forget to update**
-   - ❌ Completing 10 tasks without checking them off
-   - ✅ Update Task.md immediately
-
-3. **Don't be too vague**
-   - ❌ "Implement authentication"
-   - ✅ "Set up Google OAuth with redirect flow and session management"
-
-4. **Don't overplan**
-   - ❌ Planning every detail for 6 months
-   - ✅ Detailed plan for 2-4 weeks, high-level beyond that
-
----
-
-## 🎓 Example Commands
-
-Try these with Claude Code:
-
-**Starting a project:**
-```
-"Based on PLANNING_TEMPLATE.md, help me create a PLANNING.md
-for [my project idea]"
-```
-
-**Creating implementation plan:**
-```
-"Based on my PLANNING.md, create a detailed Task.md using TASK_TEMPLATE.md"
-```
-
-**Daily development:**
-```
-"@Task.md What should I work on next?"
-"@Task.md Let's implement section 3 (API Endpoints)"
-```
-
-**Tracking progress:**
-```
-"@Task.md Generate a progress report"
-"What percentage of Task.md is complete?"
-"Show me all incomplete tasks in @Task.md"
-```
-
-**Adding features:**
-```
-"Add [new feature] to @PLANNING.md and create implementation
-tasks in @Task.md"
-```
-
-**Strategic decisions:**
-```
-"@PLANNING.md Should we use PostgreSQL or MongoDB for this project?"
-"Based on @PLANNING.md, what's our target audience's biggest pain point?"
-```
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. **Share your experience** - Open an issue with your success story
-2. **Improve templates** - Submit PRs with template enhancements
-3. **Add examples** - Share real-world examples from your projects
-4. **Fix issues** - Help improve documentation and clarity
-
-### How to Contribute
-
-1. Fork this repository
-2. Create a feature branch (`git checkout -b feature/improvement`)
-3. Commit your changes (`git commit -m 'Add some improvement'`)
-4. Push to the branch (`git push origin feature/improvement`)
-5. Open a Pull Request
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 🙏 Acknowledgments
-
-- Built with [Claude Code](https://claude.ai/code) by Anthropic
-- Inspired by the need for better AI-assisted development workflows
-- Thanks to the developer community for feedback and contributions
-
----
-
-## 📞 Questions or Feedback?
-
-- **Issues:** Open an issue in this repository
-- **Discussions:** Start a discussion for questions or ideas
-- **Twitter:** [@YourTwitterHandle](https://twitter.com/YourTwitterHandle)
-
----
-
-## ⭐ Show Your Support
-
-If this methodology helped you build better software:
-
-1. ⭐ Star this repository
-2. 🐦 Share on Twitter with #VibeCoding
-3. 📝 Write about your experience
-4. 🤝 Contribute improvements
-
----
-
-**Happy Building!** 🚀
-
-*Stop building in chaos. Start building with a system.*
+MIT License - use it however you want.
